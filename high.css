@@ -1,0 +1,92 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0% 3%;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background: #1193cb;
+  color: #111;
+}
+
+.nav-links a.active {
+  background: #1193cb;
+  color: #fff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Arimo', sans-serif;
+    background-color: #9cc8c8;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.images {
+    display: ikaw na bahala;
+    gap: ikaw na bahala;
+    width: ikaw na bahala;
+    max-width: 1000px;
+}
+
+.clouds {
+    background-color: #b2d8d8;
+    padding: 20px;
+    text-align: center;
+}
+
+.clouds::hover {
+    transform: translateY(-6px);
+}
+
+.clouds img {
+    width: ikaw na bahala;
+    height: ikaw na bahala;
+    object-fit: ikaw na bahala;
+    margin-bottom: 12px;
+}
+
+  .caption {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .subcaption {
+    font-size: 13px;
+    color: #333;
+  }
